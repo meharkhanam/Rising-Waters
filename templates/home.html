@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flood Prediction AI | Rising Waters</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='main.css') }}">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<nav class="navbar">
+    <div class="nav-container">
+        <a href="/" class="nav-brand">
+            <span class="logo-mark">🌊</span>
+            <span class="brand-name">Rising Waters</span>
+        </a>
+        <div class="nav-links">
+            <a href="/" class="nav-link active">Home</a>
+            <a href="/predict" class="nav-link">Predict</a>
+            <a href="/about" class="nav-link">About</a>
+        </div>
+    </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+    <div class="hero-container">
+        <div class="hero-left">
+            <span class="hero-badge">🤖 Machine Learning · Flood Risk</span>
+            <h1>Know the flood risk<br><span class="accent">before it's too late.</span></h1>
+            <p class="hero-desc">
+                Rising Waters uses XGBoost machine learning trained on 115 historical
+                weather records to predict flood probability — giving communities
+                and disaster teams the warning they need.
+            </p>
+            <div style="display:flex; gap:14px; flex-wrap:wrap;">
+                <a href="/predict" class="btn-primary">🔍 Check Flood Risk</a>
+                <a href="/about" class="btn-outline">Learn More</a>
+            </div>
+        </div>
+        <div class="hero-right">
+            <div class="hero-graphic">
+                <div class="flood-city">
+                    <div class="building b1"></div>
+                    <div class="building b2"></div>
+                    <div class="building b3"></div>
+                    <div class="water-layer"></div>
+                    <div class="water-layer wave2"></div>
+                    <span class="rain-drop d1">💧</span>
+                    <span class="rain-drop d2">💧</span>
+                    <span class="rain-drop d3">💧</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- STATS -->
+<section class="section section-light">
+    <div class="section-container">
+        <div class="stats-row">
+            <div class="stat-pill">
+                <span class="stat-num">96.55%</span>
+                <span class="stat-lbl">Model Accuracy</span>
+            </div>
+            <div class="stat-pill">
+                <span class="stat-num">115</span>
+                <span class="stat-lbl">Training Records</span>
+            </div>
+            <div class="stat-pill">
+                <span class="stat-num">4</span>
+                <span class="stat-lbl">ML Models Tested</span>
+            </div>
+            <div class="stat-pill">
+                <span class="stat-num">5</span>
+                <span class="stat-lbl">Weather Features</span>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- HOW MODEL DECIDES -->
+<section class="section">
+    <div class="section-container">
+        <h2 class="section-title">How the model decides</h2>
+        <p class="section-sub">Five weather indicators feed the XGBoost prediction engine</p>
+        <div class="grid-4">
+            <div class="info-card">
+                <span class="info-card-icon">☁️</span>
+                <h3>Cloud Cover</h3>
+                <p>Percentage of sky covered — higher cover correlates with rainfall risk.</p>
+            </div>
+            <div class="info-card">
+                <span class="info-card-icon">🌧️</span>
+                <h3>Annual Rainfall</h3>
+                <p>Total yearly rainfall in mm — key long-term saturation indicator.</p>
+            </div>
+            <div class="info-card">
+                <span class="info-card-icon">❄️</span>
+                <h3>Jan–Feb & Mar–May</h3>
+                <p>Early season rainfall — affects soil moisture and river levels.</p>
+            </div>
+            <div class="info-card">
+                <span class="info-card-icon">⛈️</span>
+                <h3>Jun–Sep Monsoon</h3>
+                <p>Peak monsoon rainfall — strongest predictor of flood events.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- MODEL PERFORMANCE -->
+<section class="section section-deep">
+    <div class="section-container">
+        <h2 class="section-title">Model Performance</h2>
+        <p class="section-sub">Four classifiers compared — XGBoost selected for deployment</p>
+        <div class="table-wrapper">
+            <table class="perf-table">
+                <thead>
+                    <tr><th>Model</th><th>Accuracy</th><th>Selected</th></tr>
+                </thead>
+                <tbody>
+                    <tr class="selected-row">
+                        <td>⭐ XGBoost</td>
+                        <td><span class="badge-success">96.55%</span></td>
+                        <td>✅ Deployed</td>
+                    </tr>
+                    <tr>
+                        <td>Decision Tree</td>
+                        <td><span class="badge-success">96.55%</span></td>
+                        <td>—</td>
+                    </tr>
+                    <tr>
+                        <td>Random Forest</td>
+                        <td><span class="badge-success">96.55%</span></td>
+                        <td>—</td>
+                    </tr>
+                    <tr>
+                        <td>KNN</td>
+                        <td><span class="badge-warning">89.65%</span></td>
+                        <td>—</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-section">
+    <h2>Ready to check your region?</h2>
+    <p>Enter weather data and get an instant flood risk prediction.</p>
+    <a href="/predict" class="btn-primary btn-white">🔍 Start Prediction</a>
+</section>
+
+<footer class="footer">
+    <p>🌊 Rising Waters — Flood Prediction System · Built with Python, Flask & XGBoost · © 2026</p>
+</footer>
+
+</body>
+</html>

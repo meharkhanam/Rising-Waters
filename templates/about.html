@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flood Prediction AI | About</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='main.css') }}">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<nav class="navbar">
+    <div class="nav-container">
+        <a href="/" class="nav-brand">
+            <span class="logo-mark">🌊</span>
+            <span class="brand-name">Rising Waters</span>
+        </a>
+        <div class="nav-links">
+            <a href="/" class="nav-link">Home</a>
+            <a href="/predict" class="nav-link">Predict</a>
+            <a href="/about" class="nav-link active">About</a>
+        </div>
+    </div>
+</nav>
+
+<!-- HERO - DIFFERENT FROM HOME -->
+<section class="hero hero-small" style="background: linear-gradient(135deg, #0c4a6e 0%, #075985 60%, #0369a1 100%);">
+    <div class="hero-container">
+        <div class="hero-left">
+            <span class="hero-badge" style="background:rgba(255,255,255,0.15); color:#7dd3fc; border-color:rgba(255,255,255,0.2);">About the project</span>
+            <h1 style="color:#fff;">Predicting floods<br><span style="color:#7dd3fc;">with machine learning.</span></h1>
+            <p class="hero-desc" style="color:#bae6fd;">
+                Floods are among the most devastating natural disasters, claiming thousands
+                of lives every year. Rising Waters analyzes historical rainfall and weather
+                patterns to estimate flood risk and support early warning systems.
+            </p>
+            <a href="/predict" class="btn-primary btn-white">🔍 Try the Predictor</a>
+        </div>
+        <div class="hero-right">
+            <div class="hero-graphic">
+                <div class="flood-city">
+                    <div class="building b1"></div>
+                    <div class="building b2"></div>
+                    <div class="building b3"></div>
+                    <div class="water-layer"></div>
+                    <div class="water-layer wave2"></div>
+                    <span class="rain-drop d1">💧</span>
+                    <span class="rain-drop d2">💧</span>
+                    <span class="rain-drop d3">💧</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- PROJECT OVERVIEW -->
+<section class="section section-deep">
+    <div class="section-container">
+        <div class="overview-grid">
+            <div class="overview-text">
+                <span class="light-badge">Project Overview</span>
+                <h2>A complete flood prediction pipeline</h2>
+                <p>
+                    Rising Waters was built end-to-end — from raw rainfall data to a deployed
+                    web application. The system collects historical weather data, cleans and
+                    analyzes it, trains and compares four machine learning classifiers, and
+                    deploys the best performing model through a simple, accessible interface.
+                </p>
+                <div class="overview-points">
+                    <div class="overview-point">
+                        <span class="point-num">01</span>
+                        <div>
+                            <h4>Data Collection</h4>
+                            <p>115 historical records with rainfall, humidity and cloud cover data from Kaggle.</p>
+                        </div>
+                    </div>
+                    <div class="overview-point">
+                        <span class="point-num">02</span>
+                        <div>
+                            <h4>Analysis & Preprocessing</h4>
+                            <p>Outlier handling using IQR capping, missing value checks, and feature scaling.</p>
+                        </div>
+                    </div>
+                    <div class="overview-point">
+                        <span class="point-num">03</span>
+                        <div>
+                            <h4>Model Comparison</h4>
+                            <p>Decision Tree, Random Forest, KNN and XGBoost all evaluated and compared.</p>
+                        </div>
+                    </div>
+                    <div class="overview-point">
+                        <span class="point-num">04</span>
+                        <div>
+                            <h4>Deployment</h4>
+                            <p>XGBoost model saved and integrated into a live Flask web application.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- KEY FEATURES -->
+<section class="section section-light">
+    <div class="section-container">
+        <h2 class="section-title">What this project offers</h2>
+        <p class="section-sub">Key capabilities of the Rising Waters system</p>
+        <div class="grid-3">
+            <div class="feature-box">
+                <span class="feature-icon">🎯</span>
+                <h3>Accurate Predictions</h3>
+                <p>XGBoost model validated to 96.55% accuracy on real historical flood data.</p>
+            </div>
+            <div class="feature-box">
+                <span class="feature-icon">⚡</span>
+                <h3>Instant Results</h3>
+                <p>Get a flood risk assessment in under a second after submitting weather data.</p>
+            </div>
+            <div class="feature-box">
+                <span class="feature-icon">📊</span>
+                <h3>Data-Driven</h3>
+                <p>Built on 115 real historical weather records with rigorous preprocessing.</p>
+            </div>
+            <div class="feature-box">
+                <span class="feature-icon">🌍</span>
+                <h3>Disaster Preparedness</h3>
+                <p>Supports early warning systems for disaster management authorities.</p>
+            </div>
+            <div class="feature-box">
+                <span class="feature-icon">🧠</span>
+                <h3>Best Model Selected</h3>
+                <p>Four classifiers evaluated — most reliable one deployed for production.</p>
+            </div>
+            <div class="feature-box">
+                <span class="feature-icon">💻</span>
+                <h3>Simple Interface</h3>
+                <p>Clean, accessible web form — no technical knowledge required to use.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section class="section">
+    <div class="section-container">
+        <h2 class="section-title">How it works</h2>
+        <p class="section-sub">From weather input to flood result in 4 steps</p>
+        <div class="how-steps">
+            <div class="how-step"><span class="step-icon">🌧️</span><p>Weather Input</p></div>
+            <span class="step-arrow">→</span>
+            <div class="how-step"><span class="step-icon">⚙️</span><p>Preprocessing</p></div>
+            <span class="step-arrow">→</span>
+            <div class="how-step"><span class="step-icon">🤖</span><p>XGBoost Model</p></div>
+            <span class="step-arrow">→</span>
+            <div class="how-step"><span class="step-icon">🌊</span><p>Flood Result</p></div>
+        </div>
+    </div>
+</section>
+
+<!-- TECH -->
+<section class="section section-mid">
+    <div class="section-container">
+        <h2 class="section-title">Technology used</h2>
+        <div class="grid-4">
+            <div class="info-card"><span class="info-card-icon">🐍</span><h3>Python</h3><p>Core language</p></div>
+            <div class="info-card"><span class="info-card-icon">⚗️</span><h3>Flask</h3><p>Web framework</p></div>
+            <div class="info-card"><span class="info-card-icon">🌲</span><h3>XGBoost</h3><p>ML model</p></div>
+            <div class="info-card"><span class="info-card-icon">📊</span><h3>Scikit-learn</h3><p>Preprocessing</p></div>
+        </div>
+    </div>
+</section>
+
+<!-- TEAM - BIGGER CARDS -->
+<section class="section">
+    <div class="section-container">
+        <h2 class="section-title">Meet the Team</h2>
+        <p class="section-sub">5 members behind Rising Waters</p>
+        <div class="team-grid">
+            <div class="team-card lead-card">
+                <div class="team-avatar">S</div>
+                <h4>Shaik Mohammed Asif</h4>
+                <span class="role-badge lead-badge">👑 Team Lead</span>
+            </div>
+            <div class="team-card">
+                <div class="team-avatar">A</div>
+                <h4>Afkhan Mehar Khanam</h4>
+                <span class="role-badge">Member</span>
+            </div>
+            <div class="team-card">
+                <div class="team-avatar">S</div>
+                <h4>Syed Jaffar Hussain</h4>
+                <span class="role-badge">Member</span>
+            </div>
+            <div class="team-card">
+                <div class="team-avatar">P</div>
+                <h4>Pathan Mohammed Ali</h4>
+                <span class="role-badge">Member</span>
+            </div>
+            <div class="team-card">
+                <div class="team-avatar">S</div>
+                <h4>Sumaya Shaik</h4>
+                <span class="role-badge">Member</span>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer class="footer">
+    <p>🌊 Rising Waters — Flood Prediction System · Built with Python, Flask & XGBoost · © 2026</p>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Predict | Rising Waters</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='main.css') }}">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<nav class="navbar">
+    <div class="nav-container">
+        <a href="/" class="nav-brand">
+            <span class="logo-mark">🌊</span>
+            <span class="brand-name">Rising Waters</span>
+        </a>
+        <div class="nav-links">
+            <a href="/" class="nav-link">Home</a>
+            <a href="/predict" class="nav-link active">Predict</a>
+            <a href="/about" class="nav-link">About</a>
+        </div>
+    </div>
+</nav>
+
+<section class="predict-page">
+    <div class="predict-wrapper">
+
+        <div class="predict-info">
+            <span class="hero-badge">🤖 XGBoost Model</span>
+            <h1>Flood Risk<br><span class="accent">Predictor</span></h1>
+            <p>Enter the weather and rainfall parameters for your region. Our machine learning model will analyze and return an instant flood risk result.</p>
+            <div class="predict-tips">
+                <div class="tip-row">
+                    <span class="tip-icon">🧠</span>
+                    <div>
+                        <h4>XGBoost AI Model</h4>
+                        <p>96.55% accuracy on 115 historical records</p>
+                    </div>
+                </div>
+                <div class="tip-row">
+                    <span class="tip-icon">📏</span>
+                    <div>
+                        <h4>Enter values in mm</h4>
+                        <p>All rainfall fields expect millimetres</p>
+                    </div>
+                </div>
+                <div class="tip-row">
+                    <span class="tip-icon">⚡</span>
+                    <div>
+                        <h4>Instant Result</h4>
+                        <p>Prediction is generated in under a second</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="predict-card">
+            <div class="predict-card-header">
+                <div>
+                    <h2>Prediction Form 🌧️</h2>
+                    <p class="predict-sub">Fill all fields to get your result</p>
+                </div>
+                <button class="btn-autofill" onclick="autofill()">⚡ Auto Fill</button>
+            </div>
+
+            <form action="/predict" method="POST">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>Temperature (°C)</label>
+                        <input type="number" id="temp" name="temp" placeholder="e.g. 29" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Humidity (%)</label>
+                        <input type="number" id="humidity" name="humidity" placeholder="e.g. 73" required>
+                    </div>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>Cloud Cover (%)</label>
+                        <input type="number" id="cloud_cover" name="cloud_cover" placeholder="e.g. 35" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Annual Rainfall (mm)</label>
+                        <input type="number" id="annual_rainfall" name="annual_rainfall" placeholder="e.g. 2500" required>
+                    </div>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>Jan–Feb Rainfall (mm)</label>
+                        <input type="number" id="jan_feb" name="jan_feb" placeholder="e.g. 20" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Mar–May Rainfall (mm)</label>
+                        <input type="number" id="mar_may" name="mar_may" placeholder="e.g. 300" required>
+                    </div>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>Jun–Sep Rainfall (mm)</label>
+                        <input type="number" id="jun_sep" name="jun_sep" placeholder="e.g. 1800" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Oct–Dec Rainfall (mm)</label>
+                        <input type="number" id="oct_dec" name="oct_dec" placeholder="e.g. 450" required>
+                    </div>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>Avg June Rainfall (mm)</label>
+                        <input type="number" id="avgjune" name="avgjune" placeholder="e.g. 210" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Sub Rainfall (mm)</label>
+                        <input type="number" id="sub" name="sub" placeholder="e.g. 430" required>
+                    </div>
+                </div>
+                <button type="submit" class="btn-primary btn-full" style="margin-top:8px; padding:16px; font-size:16px;">
+                    🔍 Predict Flood Risk
+                </button>
+            </form>
+        </div>
+
+    </div>
+</section>
+
+<footer class="footer">
+    <p>🌊 Rising Waters — Flood Prediction System · © 2026</p>
+</footer>
+
+<script src="{{ url_for('static', filename='main.js') }}"></script>
+</body>
+</html>
